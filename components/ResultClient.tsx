@@ -136,7 +136,7 @@ export function ResultClient({ initialResult }: ResultClientProps) {
             {/* Subtle background parallax percentile echo */}
             <div
               aria-hidden="true"
-              className="pointer-events-none select-none absolute -top-2 right-2 opacity-60"
+              className="pointer-events-none select-none absolute -top-2 right-2 opacity-40"
             >
               <ParallaxLayer speed={0.18} maxOffset={34}>
                 <span className="font-mono font-bold text-[88px] leading-none tracking-tighter text-elevated">

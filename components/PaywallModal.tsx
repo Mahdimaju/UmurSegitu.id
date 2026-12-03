@@ -493,7 +493,7 @@ export function PaywallModal({
                     Bayar sekali via QRIS. Akses langsung terbuka di browser.
                   </p>
                 </div>
-                <span className="px-2 py-1 rounded-[2px] bg-amber text-canvas font-mono text-[11px] font-bold">
+                <span className="px-2 py-1 rounded-[2px] bg-amber text-canvas font-mono text-[11px] font-bold whitespace-nowrap shrink-0">
                   {checkout?.status === "pending" ? "MENUNGGU QRIS" : "QRIS"}
                 </span>
               </div>

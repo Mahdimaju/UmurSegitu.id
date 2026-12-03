@@ -112,10 +112,10 @@ export function LandingClient({
               maxOffset={56}
               className="max-w-5xl mx-auto h-full relative"
             >
-              <span className="font-mono font-bold text-[120px] sm:text-[180px] leading-none tracking-tighter text-elevated absolute -top-4 -right-6 opacity-90">
+              <span className="font-mono font-bold text-[120px] sm:text-[180px] leading-none tracking-tighter text-elevated absolute -top-4 -right-6 opacity-50">
                 P90
               </span>
-              <span className="font-mono font-bold text-[88px] sm:text-[136px] leading-none tracking-tighter text-elevated absolute bottom-2 left-2 opacity-70">
+              <span className="font-mono font-bold text-[88px] sm:text-[136px] leading-none tracking-tighter text-elevated absolute bottom-2 left-2 opacity-40">
                 UMR
               </span>
             </ParallaxLayer>
