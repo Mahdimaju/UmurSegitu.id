@@ -348,6 +348,7 @@ export function CheckFormClient({ cities }: CheckFormClientProps) {
             >
               {errorMsg && (
                 <div
+                  id="form-error-alert"
                   role="alert"
                   className="border border-alert bg-surface px-4 py-3 rounded-[2px] text-sm text-alert font-mono"
                 >
@@ -399,12 +400,9 @@ export function CheckFormClient({ cities }: CheckFormClientProps) {
                         type="text"
                         inputMode="numeric"
                         pattern="[0-9]*"
+                        aria-invalid={Boolean(errorMsg && step === 1)}
                         value={ageText}
                         onChange={(e) => handleAgeInput(e.target.value)}
-                        onBlur={() => {
-                          const n = Number.parseInt(ageText, 10);
-                          if (!Number.isNaN(n)) updateAge(n);
-                        }}
                         className="flex-1 min-w-0 min-h-[52px] text-center bg-canvas border border-control rounded-[4px] font-mono text-2xl font-bold text-primary focus:border-envy"
                       />
                       <button
